@@ -1,10 +1,8 @@
----
-title: "06_analysis_PCA"
-format: html
-editor: visual
----
 
+
+#### Load Packages
 ```{r}
+#| label: packages06
 library("tidyverse")
 library("broom")      # devtools::install_github("tidymodels/broom")
 ```
@@ -70,18 +68,18 @@ pca_plot <- pca_fit |>
 pca_plot
 
 # hvis vi vil have et ekstra plot der viser hvor meget information vores forskellige dimensioner forklarer
-pca_fit |> 
-  tidy(matrix = "eigenvalues") |> 
-  ggplot(aes(x = PC, y = percent)) +
-  geom_bar(stat = "identity", fill = "darkgreen") +
-  scale_y_continuous(
-    labels = scales::percent_format()
-  ) +
-  theme_minimal() +
-  theme(plot.background = element_rect(fill = "white", colour = NA),
-        panel.background = element_rect(fill = "white", colour = NA)) +
-  labs(y = "Percent Explained Variance",
-       title = "Distribution of PCs' Explained Variance")
+# pca_fit |> 
+#   tidy(matrix = "eigenvalues") |> 
+#   ggplot(aes(x = PC, y = percent)) +
+#   geom_bar(stat = "identity", fill = "darkgreen") +
+#   scale_y_continuous(
+#     labels = scales::percent_format()
+#   ) +
+#   theme_minimal() +
+#   theme(plot.background = element_rect(fill = "white", colour = NA),
+#         panel.background = element_rect(fill = "white", colour = NA)) +
+#   labs(y = "Percent Explained Variance",
+#        title = "Distribution of PCs' Explained Variance")
 
 ```
 

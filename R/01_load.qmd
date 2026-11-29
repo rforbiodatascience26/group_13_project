@@ -1,7 +1,3 @@
----
-title: "01_load.qmd"
-format: html
----
 
 This document loads the files and data needed to do the analysis performed in this project. There are 6 data sets possible to load from zenodo. Furthermore additional data of the RNA sequences where necessary in order to perform a PCA plot. Thereby this data is additionally loaded from NCBI.
 
@@ -11,6 +7,7 @@ This chunk loads the packages necessary to run the next chunk.
 
 ```{r}
 #| label: packages01
+#| message: false
 # Packages used should be installed before loading
 
 library("tidyverse")      # Used for the download function and mapping
@@ -70,6 +67,7 @@ paths <- map2_chr(files$name, files$url, get_file)  # iterate over the two input
 Additional data was imported from NCBI GEO (Genome Expression Omnibus). This data was not accessible at zenodo.org and thereby needed to be downloaded on it's own.
 
 ```{r}
+#| label: Downloading second dataset
 # Downloading the zipped textfile from ncbi
 download.file(
   url = "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE49nnn/GSE49289/suppl/GSE49289_Fujisawa_etal_NGS_FULRNAi_RPKM.txt.gz",
