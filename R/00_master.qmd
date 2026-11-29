@@ -5,15 +5,11 @@ format:
   html:
     toc: true
     toc-location: left
-    number-sections: true
-    code-fold: true
-    code-summary: "Show code"
     theme: cosmo
     embed-resources: true
 execute:
   echo: true
-  warning: false
-  message: false
+  ecal: true
 editor: visual
 ---
 
