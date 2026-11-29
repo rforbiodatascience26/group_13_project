@@ -13,10 +13,10 @@ format:
 ## Introduction to data
 
 ::: r-fit-text
-- Article originally published in 2014 by Fujisawa *et al.*[^1]
-- In the tomato: *Solanum lycopersicum*, what gene targets do the key ripening regulators: *FUL1* and *FUL2* have, and what effect do they have on fruit ripening?
-- Three primary genotypes were examined: a wild type, a *FUL1*/*FUL2* repressed and one where the primary ripening inhibitor gene, *rin*, was mutated.
-- Transcriptome profiling, functional classification and *in vitro* assays
+-   Article originally published in 2014 by Fujisawa *et al.*[^1]
+-   In the tomato: *Solanum lycopersicum*, what gene targets do the key ripening regulators: *FUL1* and *FUL2* have, and what effect do they have on fruit ripening?
+-   Three primary genotypes were examined: a wild type, a *FUL1*/*FUL2*, *TF18*, repressed and one where the primary ripening inhibitor gene, *rin*, was mutated.
+-   Transcriptome profiling, functional classification and *in vitro* assays
 :::
 
 [^1]: Transcriptional Regulation of Fruit Ripening by Tomato FRUITFULL Homologs and Associated MADS Box Proteins, *The Plant Cell*, Volume 26, Issue 1, January 2014, Pages 89–101, <https://doi.org/10.1105/tpc.113.119453>

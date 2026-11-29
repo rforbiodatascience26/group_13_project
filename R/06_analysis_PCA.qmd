@@ -42,9 +42,11 @@ PC2 <- str_c("PC2 (", round(explained_var[2]*100, 2), "%)")
 pca_plot <- pca_fit |>
   
   augment(RNA_clean) |> # add original dataset back in to get the metadata
-  
+
   # visualize the first two principal components 
+
   ggplot(aes(.fittedPC1, .fittedPC2, fill = status, shape = sample)) + 
+  
   geom_point(size = 3) +
   
   scale_fill_manual(values = c(Green = "darkgreen", Pink = "hotpink"),
@@ -52,17 +54,26 @@ pca_plot <- pca_fit |>
   
   scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24)) +
   
-  theme_minimal(base_size = 12) +
+  labs(title = "PCA Analysis of Cell line and Maturation State",
+       x = "PCA1",
+       y = "PCA2",
+       shape = "Cell line",
+       fill = "Maturation state")
+
+  theme_bw(base_size = 12) +
+    
   labs(title = "PCA of Cell line and Maturation State",
        x = PC1,
        y = PC2,
        shape = "Plant line",
        fill = "Maturation state",
        caption = "Data source from GEO acession number: GSE49289") +
+    
   theme(plot.title = element_text(hjust = 0.5),
         plot.background = element_rect(fill = "white", colour = NA),
         panel.background = element_rect(fill = "white", colour = NA),
         plot.caption.position = "plot")
+
 
 pca_plot
 
