@@ -54,11 +54,11 @@ pca_plot <- pca_fit |>
   
   scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24)) +
   
-  labs(title = "PCA Analysis of Cell line and Maturation State",
-       x = "PCA1",
-       y = "PCA2",
-       shape = "Cell line",
-       fill = "Maturation state")
+  #labs(title = "PCA Analysis of Cell line and Maturation State",
+  #     x = "PCA1",
+  #     y = "PCA2",
+  #     shape = "Cell line",
+  #     fill = "Maturation state")
 
   theme_bw(base_size = 12) +
     
@@ -68,12 +68,8 @@ pca_plot <- pca_fit |>
        shape = "Plant line",
        fill = "Maturation state",
        caption = "Data source from GEO acession number: GSE49289") +
-    
-  theme(plot.title = element_text(hjust = 0.5),
-        plot.background = element_rect(fill = "white", colour = NA),
-        panel.background = element_rect(fill = "white", colour = NA),
-        plot.caption.position = "plot")
 
+  theme(plot.caption = element_text(hjust = 1.5))
 
 pca_plot
 
