@@ -82,7 +82,7 @@ pca_plot
 
 ```
 
-PCA analysis of reads per kilbase million (RPKM) of RNA sequencing data. Each cell line in a specfic maturation state has been measured in biological triplicates. The green and red maturation state represents the colour of the tomato fruits at respectively 35 and 45 days after pollination.
+PCA analysis of reads per kilobase million (RPKM) of RNA sequencing data. Each cell line in a specfic maturation state has been measured in biological triplicates. The green and red maturation state represents the colour of the tomato fruits at respectively 35 and 45 days after pollination.
 
 The following guide was used in the creation of the scaled data and the PCA plot: <https://clauswilke.com/blog/2020/09/07/pca-tidyverse-style/>
 
