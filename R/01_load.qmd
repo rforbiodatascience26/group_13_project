@@ -64,7 +64,7 @@ get_file <- function(name, url) {
 }
 
 ## Running the download
-paths <- map2_chr(files$name, files$url, get_file)  #mapping that uses two arguments for a function (and makes it into a character)
+paths <- map2_chr(files$name, files$url, get_file)  # iterate over the two input lists applying their elements to the function and returning a string
 ```
 
 Additional data was imported from NCBI GEO (Genome Expression Omnibus). This data was not accessible at zenodo.org and thereby needed to be downloaded on it's own.
