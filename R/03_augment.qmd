@@ -45,15 +45,24 @@ Data_set_1_sf1 <- Data_set_1_clean |>
   #converts <chr> to <dbl> and removes ',' as thousands delimiter
   mutate(across(c(mean, sd), parse_number)) |>  
   group_by(Gene_Name) |>
-  # nest() |> 
-  # mutate(ref = map_dbl(data, ~ .x$mean[.x$Dataset == "AC" & .x$Age == "P"])) |> 
   mutate(
    ref       = mean[Dataset == "AC" & Age == "P"],
    mean_norm = mean / ref,
    sd_norm   = sd / ref
   ) |> 
-  # unnest(data) |> 
   ungroup()
+
+  # Alternative to the last mutate using purrr 
+  # nest() |>
+  # mutate(
+  #   ref = map_dbl(data, ~ .x$mean[.x$Dataset == "AC" & .x$Age == "P"])
+  #   ) |>
+  # unnest(data) |>
+  # mutate(
+  #   mean_norm = mean / ref,
+  #   sd_norm   = sd / ref
+  # ) |> 
+  # ungroup()
 
 
 Data_set_1_sf1 
