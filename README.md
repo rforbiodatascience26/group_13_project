@@ -41,6 +41,7 @@ In order to run this project the following packages must be installed:
 For this work several versions of AI was used:
 
 - Claude, Sonnet 5.5, <https://claude.ai/>
+- Gemini, Hydrogen, Google, <https://gemini.google.com>
 
 - [tool] ([version], [provider], [link])
 
