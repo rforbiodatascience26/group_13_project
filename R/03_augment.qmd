@@ -1,15 +1,11 @@
----
-title: "03_augment"
-format: html
----
-
-#### Loading packages
+#### Load Packages
 
 ```{r}
 #| label: packages03
 #| message: false
 # Packages used should be installed before loading
 library("tidyverse")
+library("readxl")
 ```
 
 ### Introduction
@@ -21,14 +17,6 @@ According to the figure text in the 'Supplementary Table 1' ([link to zip file](
 #### Creating relative expression data from the qRT-PCR experiment (supp. 1a)
 
 As we are going to be working with this data separately in an analysis, we are going to create a new tibble, with the standardized columns, as opposed to adding it to the already cleaned data set.
-
-```{r}
-#| label: Loading packages
-#| message: false
-
-library("tidyverse")
-library("readxl")
-```
 
 #### Load data from /data
 
@@ -62,8 +50,20 @@ Data_set_1_sf1 <- Data_set_1_clean |>
   ) |> 
   ungroup()
 
+  # Alternative to the last mutate using purrr 
+  # nest() |>
+  # mutate(
+  #   ref = map_dbl(data, ~ .x$mean[.x$Dataset == "AC" & .x$Age == "P"])
+  #   ) |>
+  # unnest(data) |>
+  # mutate(
+  #   mean_norm = mean / ref,
+  #   sd_norm   = sd / ref
+  # ) |> 
+  # ungroup()
 
-Data_set_1_sf1
+
+Data_set_1_sf1 
 ```
 
 #### Save the workable files in data/ folder

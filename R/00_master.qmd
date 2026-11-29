@@ -1,42 +1,50 @@
 ---
-title: "Master"
+title: "Master document"
 author: "Group 13"
 format:
   html:
-    embed-resources: true
-    theme: cosmo
     toc: true
-    toc-depth: 2
+    toc-location: left
+    theme: cosmo
+    embed-resources: true
 execute:
   echo: true
-  eval: true
+  ecal: true
+editor: visual
 ---
 
 ```{r}
-#| include: false
+#| label: setup
+#| echo: false
 options(bitmapType = "cairo")
 ```
 
 # 1. Load Data
+## 01_load.qmd
 
 {{< include 01_load.qmd >}}
 
 # 2. Clean Data
+## 02_clean.qmd
 
 {{< include 02_clean.qmd >}}
 
 # 3. Augment Data
+## 03_augment.qmd
 
 {{< include 03_augment.qmd >}}
 
-# 4. Analysis
+# 4. Heatmap with Clustering
+## 04_analysis_heatmap.qmd
 
-{{< include 04_Analysis.qmd >}}
+{{< include 04_analysis_heatmap.qmd >}}
 
-# 5. Subfigure 1A
+# 5. Subfigure 1
+## 05_analysis_SubFig1.qmd
 
 {{< include 05_analysis_SubFig1.qmd >}}
 
-# 6. Subfigure 1B
+# 6. Principal Component Analysis
+## 06_analysis_PCA.qmd
 
-{{< include 06_analysis_Subfig1B.qmd >}}
+{{< include 06_analysis_PCA.qmd >}}

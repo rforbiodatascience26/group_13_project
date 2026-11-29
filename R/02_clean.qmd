@@ -1,9 +1,5 @@
----
-title: "02_clean"
-format: html
----
 
-#### Loading packages
+#### Load Packages
 
 ```{r}
 #| label: packages02
@@ -131,7 +127,7 @@ Data_set_1_clean <- Data_set_1 |>
   # manually extract the last two gene name, that are different in plots
   mutate(Gene_Name = if_else(str_detect(Description, "\\bGRAS\\b"), "GRAS", Gene_Name)) |> 
   mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTomLoxC\\b"), "LoxC", Gene_Name)) |> 
-  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTDR4\\b"), "FUL1<", Gene_Name))
+  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTDR4\\b"), "FUL1", Gene_Name))
 ```
 
 ## RNA-seq Data
@@ -139,7 +135,7 @@ Data_set_1_clean <- Data_set_1 |>
 #### Loading and inspecting file
 
 ```{r}
-#| eval: false
+#| eval: true
 #| warning: false
 
 RNA_seq <- read.delim("../data/_raw/GSE49289_Fujisawa_etal_NGS_FULRNAi_RPKM.txt.gz", skip = 1, row.names = 1, check.names = FALSE)

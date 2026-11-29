@@ -1,14 +1,7 @@
----
-title: "05_analysis_SubFig1"
-author: "Group 13"
-format: html
-editor: visual
----
-
-## Packages needed
+#### Load Packages
 
 ```{r}
-#| label: loading packages05
+#| label: packages05
 #| message: false
 library("readr")
 library("tidyverse")
@@ -124,7 +117,7 @@ SubFig1A_plot <- data_subfig1A |>
 
 # Save the file for results
 ggsave(
-  filename = "../results/04_SubFig1A.png",
+  filename = "../results/05_SubFig1A.png",
   plot = SubFig1A_plot,
   width = 8,
   height = 8,
@@ -211,12 +204,14 @@ subfig1B_plot <- data_subfig1B %>%
     axis.text.x = element_text(size = 14, face = "bold", color = "black"),
     axis.text.y = element_text(size = 14, face = "bold", color = "black"),
     panel.grid.minor = element_blank(),
-    panel.border = element_rect(colour = "black", fill = NA, linewidth = 1)
+    panel.border = element_rect(colour = "black", fill = NA, linewidth = 1),
+    plot.background = element_rect(fill = "white", colour = NA),
+    panel.background = element_rect(fill = "white", colour = NA)
   )
 
 # Save the file for results
 ggsave(
-  filename = "../results/04_SubFig1B.png",
+  filename = "../results/05_SubFig1B.png",
   plot = subfig1B_plot,
   width = 8,
   height = 8,
