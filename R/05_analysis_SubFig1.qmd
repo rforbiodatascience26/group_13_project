@@ -1,14 +1,7 @@
----
-title: "05_analysis_SubFig1"
-author: "Group 13"
-format: html
-editor: visual
----
-
-## Packages needed
+#### Load Packages
 
 ```{r}
-#| label: loading packages05
+#| label: packages05
 #| message: false
 library("readr")
 library("tidyverse")

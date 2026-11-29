@@ -1,9 +1,5 @@
----
-title: "02_clean"
-format: html
----
 
-#### Loading packages
+#### Load Packages
 
 ```{r}
 #| label: packages02
