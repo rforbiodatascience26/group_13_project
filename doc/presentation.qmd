@@ -7,6 +7,7 @@ format:
     css: styles.css # for certain layout definitions, like the LaTeX preamble
     slide-number: true #adds slide numbers
     footer: "Group 13" #adds a footer on slides
+    embed-resources: true
 ---
 
 ## Introduction to data
@@ -72,12 +73,15 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 - The dendrogram groups genes with similar expression patterns
 
-- Challenges with subplot alignment
+  - Methodology lacking from article
+
+- 
 :::
 
 ::: {.column width="55%"}
-![](../results/04_heatmap.png){fig-align="center" height="480"}
+![Heatmap w/ Clustering](../results/04_heatmap.png){fig-align="center" height="580px"}
 :::
+
 :::::
 
 ## Figure 2 - Expression and validation
@@ -89,11 +93,11 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ::::: columns
 ::: {.column width="50%"}
-![](../results/04_SubFig1A.png){width="70%"}
+![](../results/05_SubFig1A.png){width="70%"}
 :::
 
 ::: {.column width="50%"}
-![](../results/04_SubFig1B.png){width="70%"}
+![](../results/05_SubFig1B.png){width="70%"}
 :::
 :::::
 
@@ -101,7 +105,7 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ::::: columns
 ::: {.column width="60%"}
-![](../results/04_PCA.png){width="100%"}
+![](../results/06_PCA.png){width="100%"}
 :::
 
 ::: {.column width="40%"}

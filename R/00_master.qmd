@@ -35,7 +35,7 @@ options(bitmapType = "cairo")
 
 {{< include 04_analysis_heatmap.qmd >}}
 
-# 5. Subfigure 1A
+# 5. Subfigure 1
 
 {{< include 05_analysis_SubFig1.qmd >}}
 
