@@ -124,7 +124,7 @@ SubFig1A_plot <- data_subfig1A |>
 
 # Save the file for results
 ggsave(
-  filename = "../results/04_SubFig1A.png",
+  filename = "../results/05_SubFig1A.png",
   plot = SubFig1A_plot,
   width = 8,
   height = 8,
@@ -218,7 +218,7 @@ subfig1B_plot <- data_subfig1B %>%
 
 # Save the file for results
 ggsave(
-  filename = "../results/04_SubFig1B.png",
+  filename = "../results/05_SubFig1B.png",
   plot = subfig1B_plot,
   width = 8,
   height = 8,

@@ -72,11 +72,11 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 - The dendrogram groups genes with similar expression patterns
 
-- More information...
+- Challenges with subplot alignment
 :::
 
 ::: {.column width="55%"}
-![](../results/04_heatmap.png){fig-align="center" height="580"}
+![](../results/04_heatmap.png){fig-align="center" height="480"}
 :::
 :::::
 

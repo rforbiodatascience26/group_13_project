@@ -160,7 +160,7 @@ p_heat <- heatmap_df |>
     high = "red",
     midpoint = 0,
     limits = c(-10,10),
-    oob = scales::squish # Set "out of boundary" values to be within the limits
+    oob = scales::squish # Set "out of boundary" values to be = the limits
   ) +
   
   # position x- and y-axis labels 

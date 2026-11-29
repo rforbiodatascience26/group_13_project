@@ -64,7 +64,8 @@ pca_plot <- pca_fit |>
        caption = "Data source from GEO acession number: GSE49289") +
   theme(plot.title = element_text(hjust = 0.5),
         plot.background = element_rect(fill = "white", colour = NA),
-        panel.background = element_rect(fill = "white", colour = NA))
+        panel.background = element_rect(fill = "white", colour = NA),
+        plot.caption.position = "plot")
 
 pca_plot
 
@@ -92,7 +93,7 @@ The following guide was used in the creation of the scaled data and the PCA plot
 
 ```{r}
 ggsave(
-  filename = "../results/04_PCA.png",
+  filename = "../results/06_PCA.png",
   plot = pca_plot,
   width = 8,
   height = 6,
