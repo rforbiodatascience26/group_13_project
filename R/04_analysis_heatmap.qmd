@@ -128,7 +128,7 @@ gene_labels <- heatmap_df |>
   
   distinct(Gene_ID, Gene_Name) |>
   
-  mutate(label = paste(Gene_ID, Gene_Name)) |>
+  mutate(label = paste(Gene_Name)) |>
   
   select(Gene_ID, label) |>
   
@@ -137,6 +137,7 @@ gene_labels <- heatmap_df |>
 
 ```{r}
 cols_p <- colnames(heatmap_df[3:9])
+cols_simplified <- c("wt","TF18","rin","TF18/wt_2","rin/wt_2","TF18/wt_1","rin/wt_1")
 ```
 
 ### Create Heatmap
@@ -162,7 +163,7 @@ p_heat <- heatmap_df |>
   ) +
   
   # position x- and y-axis labels 
-  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p) +
+  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p, labels = cols_simplified) +
   scale_y_discrete(position = "right", expand = c(0, 0), labels = gene_labels) +
   
   # Remove x-
@@ -205,7 +206,8 @@ p_heat <- heatmap_df |>
     # Position y axis
     axis.text.y.right = element_text(
       size = 8,
-      colour = "black"
+      colour = "black",
+      hjust = 0
     ),
     
     legend.position = "bottom",

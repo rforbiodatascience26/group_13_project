@@ -183,7 +183,7 @@ subfig1B_plot <- data_subfig1B %>%
   ) +
   annotate(
     "text",
-    x = 0.8, y = 2.2,
+    x = 0.8, y = 2.4,
     label = r2_line,
     parse = TRUE,
     size = 5.5
@@ -201,7 +201,7 @@ subfig1B_plot <- data_subfig1B %>%
     expand = c(0,0)
   )+
   
-  theme_minimal()+
+  theme_bw()+
   
   #Formatting the plot to look like the original
   theme(
