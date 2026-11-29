@@ -201,12 +201,13 @@ p_heat <- heatmap_df |>
       hjust = 0,
       vjust = 0,
       colour = "black",
-      face = "bold"
+      face = "bold",
+      size = 14
     ),
     
     # Position y axis
     axis.text.y.right = element_text(
-      size = 8,
+      size = 12,
       colour = "black",
       hjust = 0
     ),

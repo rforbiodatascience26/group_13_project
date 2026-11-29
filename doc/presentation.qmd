@@ -15,8 +15,8 @@ format:
 ::: r-fit-text
 -   Article originally published in 2014 by Fujisawa *et al.*[^1]
 -   In the tomato: *Solanum lycopersicum*, what gene targets do the key ripening regulators: *FUL1* and *FUL2* have, and what effect do they have on fruit ripening?
--   Three primary genotypes were examined: a wild type, a *FUL1*/*FUL2*, *TF18*, repressed and one where the primary ripening inhibitor gene, *rin*, was mutated.
--   Transcriptome profiling, functional classification and *in vitro* assays
+-   Three primary genotypes were examined: a wild type, a *FUL1*/*FUL2* (*TF18*) repressed and one where the primary ripening inhibitor gene *rin* was mutated.
+-   Transcriptome profiling, functional classification and *in vitro* assays at 35 and 45 days after pollination, after 'fruit growth' and '- ripening' below.
 :::
 
 [^1]: Transcriptional Regulation of Fruit Ripening by Tomato FRUITFULL Homologs and Associated MADS Box Proteins, *The Plant Cell*, Volume 26, Issue 1, January 2014, Pages 89–101, <https://doi.org/10.1105/tpc.113.119453>
@@ -32,7 +32,7 @@ format:
 **Hypothesis:** FUL1/FUL2 are required for normal ripening-associated gene expression, and their suppression will limit the transcriptional changes from the green to the pink stage in a pattern distinct from that of the *rin* mutation.
 
 <br>
- 
+
 To test this, we recreate and analyse transcriptome profiling figures from the article and its supplement:
 
 ## Figures to recreate
@@ -57,38 +57,65 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ## Materials: Data from article
 
-![Data availability](presentation_files/Data_Dryad.png){fig-align="center" height="500"}
+::: r-fit-text
+-   Open data publishing platform at [datadryad.org]{.underline}.
+-   Initially found data was already modified - original data was found later.
+-   Excel sheet requiring tidying to allow easy tidyverse-style plotting
+:::
+
+![Data availability at DRYAD](presentation_files/Data_Dryad.png){fig-align="center" height="200"}
 
 ## Methods of data modelling {.smaller}
 
-- Data wrangled into tidy format for analysis with tidyverse
+-   Data wrangled into tidy format for analysis with tidyverse
 
-![Workflow from raw data to results](presentation_files/Flow_diagram.png){fig-align="center" height="430"}
+![Workflow from raw data to results.](presentation_files/Flow_diagram.png){fig-align="center" height="430"}
 
 ## Figure 1 - Expression patterns {.smaller}
 
-::::: columns
-::: {.column width="45%"}
-- The heatmap shows which genes are up- and downregulated
+:::::: columns
+:::: {.column width="45%"}
+::: r-fit-text
+-   Up- and downregulated genes of each genotype between samplings, as well as comparisons between variants at late and early sampling.
 
-- The dendrogram groups genes with similar expression patterns
+-   The dendrogram groups genes with similar expression patterns
 
-  - Methodology lacking from article
+    -   Methodology lacking from article.
+    -   Examples of clusters: ACS2/ACS4/PG2A and HB-1/CNR/TAGL1/FUL2.
 
-- 
+-   Clear change in expression pattern of both variants, with nearly no change in expression between early and late sampling.
+
+-   More significant decrease in expression of the 31 genes in TF18 than in rin variant, indicating a further upstream role of FUL1/FUL2.
 :::
+::::
 
 ::: {.column width="55%"}
 ![Heatmap w/ Clustering](../results/04_heatmap.png){fig-align="center" height="580px"}
 :::
+::::::
 
+## Figure 2 - PCA Analysis {.smaller}
+
+::::: columns
+::: {.column width="60%"}
+![](../results/06_PCA.png){width="100%"}
+:::
+
+::: {.column width="40%"}
+-   AC changes clearly from green to pink (35 to 45 days after pollination)
+-   *rin* differs from AC but still changes between stages
+-   TF18 changes little, suggesting normal ripening-associated expression depends on FUL1/FUL2
+-   Green TF18 differs from green AC and *rin*: an effect already before ripening
+-   Limitation: PC1 and PC2 show only \~half of the variance
+:::
 :::::
 
-## Figure 2 - Expression and validation
+## Figure 3 - Expression and validation
 
 ::: r-fit-text
-- Several ripening genes, e.g. *ACS2* and *PSY1*, are induced in pink AC but barely expressed in *rin* and TF18
-- qRT-PCR and RNA-seq measurements of selected genes agree well (R² = 0.94), supporting the reliability of the RNA-seq data
+-   Not complete replica. CNR/RIN showed difference in ratios. Decision to streamline axis intervals.
+-   Several ripening genes, e.g. *ACS2* and *PSY1*, are induced in the wild type but barely expressed in *rin* and TF18
+-   qRT-PCR and RNA-seq measurements of selected genes agree well (R² = 0.94), supporting the reliability of the RNA-seq data
 :::
 
 ::::: columns
@@ -101,22 +128,6 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 :::::
 
-## Figure 3 - PCA Analysis {.smaller}
-
-::::: columns
-::: {.column width="60%"}
-![](../results/06_PCA.png){width="100%"}
-:::
-
-::: {.column width="40%"}
-- AC changes clearly from green to pink (35 to 45 days after pollination)
-- *rin* differs from AC but still changes between stages
-- TF18 changes little, suggesting normal ripening-associated expression depends on FUL1/FUL2
-- Green TF18 differs from green AC and *rin*: an effect already before ripening
-- Limitation: PC1 and PC2 show only \~half of the variance
-:::
-:::::
-
 ## Discussion
 
 ::: r-fit-text
@@ -126,13 +137,9 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 -   Little separation between TF18 stages (PCA)
 -   In pink fruit (45 days after pollination), many ripening-related genes are more reduced in TF18 than in *rin*
 
-**Validation & Limitation**
--   RNA-seq validated against qRT-PCR for selected genes
--   Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites)
--   Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
+**Validation & Limitation** - RNA-seq validated against qRT-PCR for selected genes - Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites) - Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
 
 <br>
 
-**Conclusion**
-Our analysis supports the hypothesis that FUL1/FUL2 are important for ripening-associated gene expression. Their suppression largely limits the changes seen in wild-type fruit, in a pattern distinct from, and for many selected genes stronger than, that of the *rin* mutation.
+**Conclusion** Our analysis supports the hypothesis that FUL1/FUL2 are important for ripening-associated gene expression. Their suppression largely limits the changes seen in wild-type fruit, in a pattern distinct from, and for many selected genes stronger than, that of the *rin* mutation.
 :::
