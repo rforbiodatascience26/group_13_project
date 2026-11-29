@@ -40,7 +40,10 @@ SubFig1A_plot <- data_subfig1A |>
   
   scale_fill_manual(values = c("#4f81bd", 
                                "#c0504d", 
-                               "#9bbb59")) +
+                               "#9bbb59"),
+                    labels = c("AC" = "wt", 
+                               "TF18" = "TF18",
+                               "rin" = "rin")) +
   
   geom_linerange(
     aes(ymin = mean_norm, 
