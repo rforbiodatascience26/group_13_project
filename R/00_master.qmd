@@ -3,17 +3,23 @@ title: "Master"
 author: "Group 13"
 format:
   html:
-    embed-resources: true
-    theme: cosmo
     toc: true
-    toc-depth: 2
+    toc-location: left
+    number-sections: true
+    code-fold: true
+    code-summary: "Show code"
+    theme: cosmo
+    embed-resources: true
 execute:
   echo: true
-  eval: true
+  warning: false
+  message: false
+editor: visual
 ---
 
 ```{r}
-#| include: false
+#| label: setup
+#| include: true
 options(bitmapType = "cairo")
 ```
 
@@ -31,7 +37,7 @@ options(bitmapType = "cairo")
 
 # 4. Analysis
 
-{{< include 04_Analysis.qmd >}}
+{{< include 04_analysis_heatmap.qmd >}}
 
 # 5. Subfigure 1A
 
@@ -39,4 +45,4 @@ options(bitmapType = "cairo")
 
 # 6. Subfigure 1B
 
-{{< include 06_analysis_Subfig1B.qmd >}}
+{{< include 06_analysis_PCA.qmd >}}

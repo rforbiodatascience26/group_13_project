@@ -139,7 +139,7 @@ Data_set_1_clean <- Data_set_1 |>
 #### Loading and inspecting file
 
 ```{r}
-#| eval: false
+#| eval: true
 #| warning: false
 
 RNA_seq <- read.delim("../data/_raw/GSE49289_Fujisawa_etal_NGS_FULRNAi_RPKM.txt.gz", skip = 1, row.names = 1, check.names = FALSE)
