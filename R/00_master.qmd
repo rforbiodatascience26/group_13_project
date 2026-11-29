@@ -1,18 +1,20 @@
 ---
-title: "Master"
+title: "Master document"
 author: "Group 13"
 format:
   html:
-    embed-resources: true
-    theme: cosmo
     toc: true
-    toc-depth: 2
+    toc-location: left
+    theme: cosmo
+    embed-resources: true
 execute:
   echo: true
-  eval: true
+  ecal: true
+editor: visual
 ---
 
 ```{r}
+#| label: setup
 #| echo: false
 options(bitmapType = "cairo")
 ```
@@ -37,7 +39,7 @@ options(bitmapType = "cairo")
 
 {{< include 04_analysis_heatmap.qmd >}}
 
-# 5. Subfigure 1A
+# 5. Subfigure 1
 ## 05_analysis_SubFig1.qmd
 
 {{< include 05_analysis_SubFig1.qmd >}}

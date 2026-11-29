@@ -1,4 +1,3 @@
-
 This document loads the files and data needed to do the analysis performed in this project. There are 6 data sets possible to load from zenodo. Furthermore additional data of the RNA sequences where necessary in order to perform a PCA plot. Thereby this data is additionally loaded from NCBI.
 
 #### Load Packages
