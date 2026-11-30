@@ -134,7 +134,7 @@ gene_labels <- heatmap_df |>
   
   distinct(Gene_ID, Gene_Name) |>
   
-  mutate(label = paste(Gene_ID, Gene_Name)) |>
+  mutate(label = paste(Gene_Name)) |>
   
   select(Gene_ID, label) |>
   
@@ -172,7 +172,7 @@ p_heat <- heatmap_df |>
   ) +
   
   # Position x- and y-axis labels 
-  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p) +
+  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p, labels = cols_simplified) +
   scale_y_discrete(position = "right", expand = c(0, 0), labels = gene_labels) +
   
   # Format axes
@@ -209,13 +209,15 @@ p_heat <- heatmap_df |>
       hjust = 0,
       vjust = 0,
       colour = "black",
-      face = "bold"
+      face = "bold",
+      size = 12
     ),
     
     # Position y axis
     axis.text.y.right = element_text(
-      size = 8,
-      colour = "black"
+      size = 10,
+      colour = "black",
+      hjust = 0
     ),
     
     legend.position = "bottom",
