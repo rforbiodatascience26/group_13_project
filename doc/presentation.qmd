@@ -202,10 +202,10 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ::::: {.columns .fragment .fade-in data-fragment-index="3"}
 ::: {.column width="50%"}
-![Supplementary Figure 1B from article](presentation_files/sf1b.png){width="100%" height="450"}
+![Supplementary Figure 1B from article](presentation_files/sf1b.png){width="100%" height="425"}
 :::
 ::: {.column width="50%"}
-![Recreated](../results/05_SubFig1B.png){width="100%" height="450" fig-align="center"}
+![Recreated](../results/05_SubFig1B.png){width="100%" height="425" fig-align="center"}
 
 :::
 :::
