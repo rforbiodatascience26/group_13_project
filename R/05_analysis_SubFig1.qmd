@@ -188,7 +188,8 @@ subfig1B_plot <- data_subfig1B %>%
               linetype = "11", 
               linewidth = 0.9, 
               color = "black", 
-              se = FALSE)+
+              se = FALSE,
+              fullrange = TRUE)+
   
   # Inserting the equation and R^2 in the plot
   annotate(
@@ -211,11 +212,13 @@ subfig1B_plot <- data_subfig1B %>%
   
   # Make the plot start in (0,0)
   scale_y_continuous(
-    expand = c(0,0)
+    expand = c(0,0),
+    limits = c(0,3.3)
   )+
   
   scale_x_continuous(
-    expand = c(0,0)
+    expand = c(0,0),
+    limits = c(0,2.5)
   )+
   
   theme_bw()+
@@ -233,15 +236,19 @@ subfig1B_plot <- data_subfig1B %>%
     panel.background = element_rect(fill = "white", colour = NA)
   )
 
-# Save the file for results
+
+subfig1B_plot
+```
+
+### Save the plot with proper height and width
+
+```{r}
 ggsave(
   filename = "../results/05_SubFig1B.png",
   plot = subfig1B_plot,
-  width = 8,
-  height = 8,
+  width = 6,
+  height = 6,
   units = "in",
   dpi = 300
 )
-
-subfig1B_plot
 ```
