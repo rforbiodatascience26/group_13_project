@@ -45,15 +45,25 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 -   **qRT-PCR vs. RNA-seq scatter plot:** Checks how well the two methods agree
 :::
 
-::: {layout-ncol="4" layout-valign="bottom"}
+:::: {layout-ncol="4" layout-valign="bottom"}
+
+:::{.fragment}
 ![Figure 1A.](presentation_files/f1a.jpeg){width="60%"}
+:::
 
+:::{.fragment}
 ![Figure 1B.](presentation_files/f1b.jpeg){width="100%"}
+:::
 
+:::{.fragment}
 ![Supplementary Figure 1A.](presentation_files/sf1a.png){width="90%"}
+:::
 
+:::{.fragment}
 ![Supplementary Figure 1B.](presentation_files/sf1b.png){width="100%"}
 :::
+
+::::
 
 ## Materials: Data from article
 
