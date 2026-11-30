@@ -56,6 +56,8 @@ Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumse
 
 To test this, we recreate and analyse transcriptome profiling figures from the article and its supplementary data -->
 
+![Reduced Ripening-Gene Transcription overview ](presentation_files/Final Gene Overview.png){width="50%"}
+
 ## Figures to recreate
 
 ::: r-fit-text
@@ -164,7 +166,12 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 ## Discussion
 
 ::: r-fit-text
-Comparing reproduced figures to the article
+**Comparing reproduced figures to the article**
+
+**Data availability and reproducibility**
+- Lacking documentation
+- Source data placement and referencing
+
 :::
 
 ::: {.r-stack}
@@ -194,18 +201,14 @@ Comparing reproduced figures to the article
 
 ::::: {.columns .fragment .fade-in data-fragment-index="3"}
 ::: {.column width="50%"}
-![Supplementary Figure 1B from article](presentation_files/sf1b.png){width="100%" height="450"}
+![Supplementary Figure 1B from article](presentation_files/sf1b.png){width="100%" height="425"}
 :::
 ::: {.column width="50%"}
-![Recreated](../results/05_SubFig1B.png){width="100%" height="450" fig-align="center"}
+![Recreated](../results/05_SubFig1B.png){width="100%" height="425" fig-align="center"}
 
 :::
 :::
 :::::
-
-**Data availability and reproducibility**
-- Lacking documentation
-- Source data placement and referencing
 
 
 ## Summing up the project
