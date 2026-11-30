@@ -1,3 +1,9 @@
+---
+format: 
+  html:
+    self-contained: true
+---
+
 #### Load Packages
 
 ```{r}
@@ -53,12 +59,6 @@ pca_plot <- pca_fit |>
                     guide = guide_legend(override.aes = list(shape = 21))) +
   
   scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24)) +
-  
-  #labs(title = "PCA Analysis of Cell line and Maturation State",
-  #     x = "PCA1",
-  #     y = "PCA2",
-  #     shape = "Cell line",
-  #     fill = "Maturation state")
 
   theme_bw(base_size = 12) +
     
