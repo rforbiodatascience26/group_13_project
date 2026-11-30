@@ -104,7 +104,7 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 ::::::
 
-### Figure 2 - Principle Component Analysis {.smaller}
+## Figure 2 - PC Analysis {.smaller}
 
 ::::: columns
 ::: {.column width="60%"}
