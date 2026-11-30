@@ -56,7 +56,6 @@ Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumse
 
 To test this, we recreate and analyse transcriptome profiling figures from the article and its supplementary data -->
 
-
 ## Figures to recreate
 
 ::: r-fit-text
@@ -145,9 +144,9 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 ## Figure 3 - Expression and validation
 
 ::: r-fit-text
--   Not complete replica. CNR/RIN showed difference in ratios. Decision to streamline axis intervals.
+-   Not complete replica. CNR/RIN showed difference in ratios. Decision to streamline axis intervals. Different slope obtained
 -   Several ripening genes, e.g. *ACS2* and *PSY1*, are induced in the wild type but barely expressed in *rin* and TF18
--   qRT-PCR and RNA-seq measurements of selected genes agree well (R² = 0.94), supporting the reliability of the RNA-seq data.  Different slope obtained
+-   qRT-PCR and RNA-seq measurements of selected genes agree well (R² = 0.94), supporting the reliability of the RNA-seq data
 :::
 
 ::::: columns
@@ -166,40 +165,42 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 ## Discussion
 
 ::: r-fit-text
-**Comparing reproduced figures to the article**
+Comparing reproduced figures to the article
 :::
 
-::::: {.columns .fragment .fade-in data-fragment-index="1"}
+::: {.r-stack}
+::::: {.columns .fragment .fade-in-then-out data-fragment-index="1"}
 ::: {.column width="50%"}
 
-![Figure 1A.](presentation_files/f1a.jpeg){height="450px"}
+![Figure 1A from article](presentation_files/f1a.jpeg){height="450px"}
 :::
 ::: {.column width="50%"}
-![Heatmap w/ Clustering](../results/04_heatmap.png){fig-align="center" height="450px"}
+![Recreated](../results/04_heatmap.png){fig-align="center" height="450px"}
 :::
 :::::
 
 
 
-::::: {.columns .fragment .fade-in data-fragment-index="2"}
+::::: {.columns .fragment .fade-in-then-out data-fragment-index="2"}
 ::: {.column width="50%"}
 
-![Supplementary Figure 1A.](presentation_files/sf1a.png){width="90%"}
+![Supplementary Figure 1A from article](presentation_files/sf1a.png){width="90%" height="450"}
 
 :::
 ::: {.column width="50%"}
-![](../results/05_SubFig1A.png){width="70%" fig-align="center"}
+![Recreated](../results/05_SubFig1A.png){width="90%" height="450" fig-align="center"}
 
 :::
 :::::
 
 ::::: {.columns .fragment .fade-in data-fragment-index="3"}
 ::: {.column width="50%"}
-![Supplementary Figure 1B.](presentation_files/sf1b.png){width="100%"}
+![Supplementary Figure 1B from article](presentation_files/sf1b.png){width="100%" height="450"}
 :::
 ::: {.column width="50%"}
-![](../results/05_SubFig1B.png){width="70%" fig-align="center"}
+![Recreated](../results/05_SubFig1B.png){width="100%" height="450" fig-align="center"}
 
+:::
 :::
 :::::
 
