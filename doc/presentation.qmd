@@ -102,10 +102,10 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 
 ::: {.column width="40%"}
--   AC changes clearly from green to pink (35 to 45 days after pollination)
--   *rin* differs from AC but still changes between stages
+-   Wild type changes clearly from green to pink (35 to 45 days after pollination)
+-   *rin* differs from wild type but still changes between stages
 -   TF18 changes little, suggesting normal ripening-associated expression depends on FUL1/FUL2
--   Green TF18 differs from green AC and *rin*: an effect already before ripening
+-   Green TF18 differs from green wild type and *rin*: an effect already before ripening
 -   Limitation: PC1 and PC2 show only \~half of the variance
 :::
 :::::
