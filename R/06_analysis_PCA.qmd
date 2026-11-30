@@ -69,7 +69,8 @@ pca_plot <- pca_fit |>
   scale_fill_manual(values = c(Green = "darkgreen", Pink = "hotpink"),
                     guide = guide_legend(override.aes = list(shape = 21))) +
   
-  scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24)) +
+  scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24),
+                     labels = c("wt", "rin", "TF18")) +
 
   theme_bw(base_size = 12) +
     
