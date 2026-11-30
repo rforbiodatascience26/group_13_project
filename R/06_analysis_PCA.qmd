@@ -74,11 +74,11 @@ pca_plot <- pca_fit |>
 
   theme_bw(base_size = 12) +
     
-  labs(title = "PCA of Cell line and Maturation State",
+  labs(title = "PCA of Genotype and Sampling Time",
        x = PC1,
        y = PC2,
-       shape = "Plant line",
-       fill = "Maturation state",
+       shape = "Genotype",
+       fill = "Sampling Time",
        caption = "Data source from GEO acession number: GSE49289") +
 
   theme(plot.caption = element_text(hjust = 1.5))
