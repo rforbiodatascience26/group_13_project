@@ -9,7 +9,7 @@ format:
     embed-resources: true
 execute:
   echo: true
-  ecal: true
+  eval: true
 editor: visual
 ---
 
