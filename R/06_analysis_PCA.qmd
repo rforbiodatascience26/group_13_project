@@ -1,3 +1,9 @@
+---
+format: 
+  html:
+    self-contained: true
+---
+
 #### Load Packages
 
 ```{r}
@@ -22,17 +28,28 @@ Some genes do not have any RPKM values and will therefore be dropped in this aug
 ```{r}
 # Scale data to unit variance
 pca_fit <- RNA_clean |>
-  select(where(is.numeric)) |> # retain only numeric columns
-  select(where(~var(.x) > 0)) |> # retain only columns with values above 0, else scale is failing
-  mutate(across(everything(), ~ log2(.x + 1))) |> # adding log transformation to avoid skewed RPKM data
-  prcomp(scale. = TRUE) # do PCA on normalized data so difference in feature magnitudes won't interfere with the analysis
+  
+  # retain only numeric columns
+  select(where(is.numeric)) |>
+  
+  # retain only columns with values above 0, else scale is failing
+  select(where(~var(.x) > 0)) |>
+  
+  # adding log transformation to avoid skewed RPKM data
+  mutate(across(everything(), ~ log2(.x + 1))) |>
+  
+  # do PCA on normalized data so difference in feature magnitudes won't
+    # interfere with the analysis
+  prcomp(scale. = TRUE) 
 ```
 
 ### Plotting
 
 ```{r}
 # Extract the first two PCA's explained variance
-explained_var <- (pca_fit |> tidy(matrix = "eigenvalues") |> pluck("percent"))[1:2]
+explained_var <- (pca_fit |> 
+                    tidy(matrix = "eigenvalues") |> 
+                    pluck("percent"))[1:2]
 
 # Format the x- and y-labels for plotting
 PC1 <- str_c("PC1 (", round(explained_var[1]*100, 2), "%)")
@@ -53,12 +70,6 @@ pca_plot <- pca_fit |>
                     guide = guide_legend(override.aes = list(shape = 21))) +
   
   scale_shape_manual(values = c(AC = 21, rin = 22 , TF18 = 24)) +
-  
-  #labs(title = "PCA Analysis of Cell line and Maturation State",
-  #     x = "PCA1",
-  #     y = "PCA2",
-  #     shape = "Cell line",
-  #     fill = "Maturation state")
 
   theme_bw(base_size = 12) +
     
@@ -73,7 +84,7 @@ pca_plot <- pca_fit |>
 
 pca_plot
 
-# hvis vi vil have et ekstra plot der viser hvor meget information vores forskellige dimensioner forklarer
+# Optional plot for distribution of %var explained
 # pca_fit |> 
 #   tidy(matrix = "eigenvalues") |> 
 #   ggplot(aes(x = PC, y = percent)) +

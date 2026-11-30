@@ -1,5 +1,10 @@
-#### Load Packages
+---
+format: 
+  html:
+    self-contained: true
+---
 
+#### Load Packages
 ```{r}
 #| label: packages04
 #| message: false
@@ -74,8 +79,12 @@ heatmap_df <- Data_set_1_clean |>
          "rin_P/AC_P" = 7,
          "TF18_G/AC_G" = 8,
          "rin_G/AC_G" = 9) |> 
-  filter(Gene_ID %in% gene_order) |> # Only keep displayed genes
-  mutate(Gene_ID = factor(Gene_ID, levels = rev(gene_order))) # order based on gene_order
+  
+  # Only keep displayed genes
+  filter(Gene_ID %in% gene_order) |>
+  
+  # order based on gene_order
+  mutate(Gene_ID = factor(Gene_ID, levels = rev(gene_order)))
 ```
 
 ### Convert to Matrix
@@ -125,7 +134,7 @@ gene_labels <- heatmap_df |>
   
   distinct(Gene_ID, Gene_Name) |>
   
-  mutate(label = paste(Gene_Name)) |>
+  mutate(label = paste(Gene_ID, Gene_Name)) |>
   
   select(Gene_ID, label) |>
   
@@ -135,7 +144,6 @@ gene_labels <- heatmap_df |>
 ### Extract the column names of the numeric features for subsequent plot ordering
 
 ```{r}
-
 cols_p <- colnames(heatmap_df |> select(where(is.numeric)))
 cols_simplified  <- c("wt","TF18","rin","TF18/wt_2","rin/wt_2","TF18/wt_1","rin/wt_1")
 
@@ -163,11 +171,11 @@ p_heat <- heatmap_df |>
     oob = scales::squish # Set "out of boundary" values to be = the limits
   ) +
   
-  # position x- and y-axis labels 
-  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p, labels = cols_simplified) +
+  # Position x- and y-axis labels 
+  scale_x_discrete(position = "top", expand = c(0, 0), limits = cols_p) +
   scale_y_discrete(position = "right", expand = c(0, 0), labels = gene_labels) +
   
-  # Remove x-
+  # Format axes
   labs(x = NULL, y = NULL, fill = "Fold Change\n(log2)") +
   
   # Place the y-axis label manually
@@ -201,25 +209,23 @@ p_heat <- heatmap_df |>
       hjust = 0,
       vjust = 0,
       colour = "black",
-      face = "bold",
-      size = 14
+      face = "bold"
     ),
     
     # Position y axis
     axis.text.y.right = element_text(
-      size = 12,
-      colour = "black",
-      hjust = 0
+      size = 8,
+      colour = "black"
     ),
     
     legend.position = "bottom",
     
-    legend.frame = element_rect(color ="black"), #,plot.margin = margin(0, 0, 0, 0)
+    legend.frame = element_rect(color ="black"),
     
     plot.margin = margin(0, 0, 0, 0) # remove extra space around plot
   )
 
-# p_heat
+p_heat
 ```
 
 ### Combine the dendrogram and heatmap using patchwork
@@ -234,14 +240,19 @@ p_dend <- p_dend +
     limits = c(0.5,                      # start at the middle of the first tile
                nrow(heatmap_mat) + 0.5), # end at the middle of the last tile 
     
-    # make sure no padding around the axes are added
-    expand = c(0, 0)                     # Important for proper alignment of p_dend with p_heat
+    # make sure no padding around the axes are added for alignment of plots
+    expand = c(0, 0)
   )
 
 p_combined <- p_dend + p_heat  +
-  patchwork::plot_layout(widths = c(1, 5)) + # squeeze p_dend to 1/5th the width of p_heat 
+  
+  # squeeze p_dend to 1/5th the width of p_heat
+  patchwork::plot_layout(widths = c(1, 5)) + 
+  
   labs(caption = "Data source: tpc119453 Supplemental Data Set 1") +
+  
   theme(plot.caption.position = "plot")
+
 p_combined
 ```
 

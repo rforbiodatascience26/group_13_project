@@ -1,3 +1,9 @@
+---
+format: 
+  html:
+    self-contained: true
+---
+
 This document loads the files and data needed to do the analysis performed in this project. There are 6 data sets possible to load from zenodo. Furthermore additional data of the RNA sequences where necessary in order to perform a PCA plot. Thereby this data is additionally loaded from NCBI.
 
 #### Load Packages
@@ -60,7 +66,8 @@ get_file <- function(name, url) {
 }
 
 ## Running the download
-paths <- map2_chr(files$name, files$url, get_file)  # iterate over the two input lists applying their elements to the function and returning a string
+paths <- map2_chr(files$name, files$url, get_file)  # iterate over the two input 
+# lists applying their elements to the function and returning a string
 ```
 
 Additional data was imported from NCBI GEO (Genome Expression Omnibus). This data was not accessible at zenodo.org and thereby needed to be downloaded on it's own.

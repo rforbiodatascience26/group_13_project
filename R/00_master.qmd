@@ -9,7 +9,7 @@ format:
     embed-resources: true
 execute:
   echo: true
-  ecal: true
+  eval: true
 editor: visual
 ---
 
@@ -19,32 +19,75 @@ editor: visual
 options(bitmapType = "cairo")
 ```
 
+# 0. Load Packages
+
+```{r}
+#| message: false
+#| warning: false
+
+library("quarto")
+library("tidyverse")
+library("here")
+```
+
+
 # 1. Load Data
+
 ## 01_load.qmd
 
 {{< include 01_load.qmd >}}
 
 # 2. Clean Data
+
 ## 02_clean.qmd
 
 {{< include 02_clean.qmd >}}
 
 # 3. Augment Data
+
 ## 03_augment.qmd
 
 {{< include 03_augment.qmd >}}
 
 # 4. Heatmap with Clustering
+
 ## 04_analysis_heatmap.qmd
 
 {{< include 04_analysis_heatmap.qmd >}}
 
 # 5. Subfigure 1
+
 ## 05_analysis_SubFig1.qmd
 
 {{< include 05_analysis_SubFig1.qmd >}}
 
 # 6. Principal Component Analysis
+
 ## 06_analysis_PCA.qmd
 
 {{< include 06_analysis_PCA.qmd >}}
+
+# Render each .qmd
+
+```{r}
+#| echo: false
+
+quarto_lst <- c("01_load.qmd", "02_clean.qmd", "03_augment.qmd", 
+           "04_analysis_heatmap.qmd", "05_analysis_SubFig1.qmd", "06_analysis_PCA.qmd")
+
+# Render all .qmd files separately
+quarto_lst |> 
+  walk(~ quarto_render(.x, execute = TRUE, output_format = "html"))
+```
+## Place render outputs in results/ folder and clean up R/ folder
+
+```{r}
+#| echo: false
+
+# Move rendered html to the results folder
+html_files <- list.files(path = getwd(), pattern = "\\.html$", full.names = TRUE)
+file.rename(html_files, file.path("../results/", basename(html_files)))
+
+# remove unwanted byproduct folders
+unlink("*_files", recursive = TRUE)
+```

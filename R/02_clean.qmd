@@ -1,3 +1,9 @@
+---
+format: 
+  html:
+    self-contained: true
+---
+
 #### Load Packages
 
 ```{r}
@@ -120,13 +126,21 @@ Data_set_1_clean <- Data_set_1 |>
  
    #Adding Gene_name coloumn to the end
   mutate(
-    Gene_Name   = str_extract(Description, "\\(([^()]*)\\)\\s*$", group = 1),   #Finding the last parenthesis and extraction the text inside it to gene_name
-    Description = str_remove(Description, "\\s*\\([^()]*\\)\\s*$")              #Removes the gene name parenthesis from the description
+    
+    # Finding the last parenthesis and extraction the text inside it to gene_name
+    Gene_Name   = str_extract(Description, "\\(([^()]*)\\)\\s*$", group = 1),
+    
+    # Removes the gene name parenthesis from the description
+    Description = str_remove(Description, "\\s*\\([^()]*\\)\\s*$")
   ) |> 
+  
   # manually extract the last gene names, that are different in plots
-  mutate(Gene_Name = if_else(str_detect(Description, "\\bGRAS\\b"), "GRAS", Gene_Name)) |> 
-  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTomLoxC\\b"), "LoxC", Gene_Name)) |> 
-  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTDR4\\b"), "FUL1", Gene_Name))
+  mutate(Gene_Name = if_else(str_detect(Description, "\\bGRAS\\b"), "GRAS", 
+                             Gene_Name)) |> 
+  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTomLoxC\\b"), "LoxC", 
+                             Gene_Name)) |> 
+  mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTDR4\\b"), "FUL1", 
+                             Gene_Name))
 ```
 
 ## RNA-seq Data
@@ -137,7 +151,11 @@ Data_set_1_clean <- Data_set_1 |>
 #| eval: true
 #| warning: false
 
-RNA_seq <- read.delim("../data/_raw/GSE49289_Fujisawa_etal_NGS_FULRNAi_RPKM.txt.gz", skip = 1, row.names = 1, check.names = FALSE)
+RNA_seq <- read.delim(
+  "../data/_raw/GSE49289_Fujisawa_etal_NGS_FULRNAi_RPKM.txt.gz", 
+  skip = 1, 
+  row.names = 1, 
+  check.names = FALSE)
 
 head(RNA_seq, 10)
 ```
@@ -149,12 +167,19 @@ Making this data set tidy might seem a bit reversed because there are so many ge
 ```{r}
 # Making the data tidy with genes as rows and each sample as a coloumn
 
-# Transposing the data so the variables (genes) are coloumns and observations (samples) are rows
+# Transposing the data so the variables (genes) are columns and observations (samples) are rows
 RNA_clean <- RNA_seq |>
-  rownames_to_column("gene") |>    # Making a column of genes instead of just hvaing the rownames
-  pivot_longer(-gene, names_to = "sample_id", values_to = "rpkm") |> # Pivot everything but genes to longer (meaning all the samples)
+  
+  # Making a column of genes instead of just having the rownames
+  rownames_to_column("gene") |>
+  
+  # Pivot everything but genes to longer (meaning all the samples)
+  pivot_longer(-gene, names_to = "sample_id", values_to = "rpkm") |>
+  
   pivot_wider(names_from = gene, values_from = rpkm) |>
+  
   separate(sample_id, sep = " ", into = c("sample", "rep")) |>
+  
   separate(sample, sep = "-", into = c("sample", "status"))
 ```
 
