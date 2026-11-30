@@ -118,13 +118,13 @@ Data_set_1_clean <- Data_set_1 |>
   # Semi_join to only get the Gene_IDs used in the paper
   semi_join(genes, by = "Gene_ID") |>
   
-  #Divide mean and standard deviation into each their columme
+  # Divide mean and standard deviation into each their column
   separate_wider_delim(c(AC_G, AC_P, TF18_P, TF18_G, rin_P, rin_G),  
                        delim = " ± ",
                        names = c("mean", "sd"),
                        names_sep = "_") |>
  
-   #Adding Gene_name coloumn to the end
+  # Adding Gene_name coloumn to the end
   mutate(
     
     # Finding the last parenthesis and extraction the text inside it to gene_name
@@ -134,7 +134,7 @@ Data_set_1_clean <- Data_set_1 |>
     Description = str_remove(Description, "\\s*\\([^()]*\\)\\s*$")
   ) |> 
   
-  # manually extract the last gene names, that are different in plots
+  # Manually extract the last gene names, that are different in plots
   mutate(Gene_Name = if_else(str_detect(Description, "\\bGRAS\\b"), "GRAS", 
                              Gene_Name)) |> 
   mutate(Gene_Name = if_else(str_detect(Gene_Name, "\\bTomLoxC\\b"), "LoxC", 
