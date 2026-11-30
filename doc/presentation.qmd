@@ -107,16 +107,15 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::::: columns
 :::: {.column width="45%"}
 ::: r-fit-text
--   Up- and downregulated genes of each genotype between ripening stages, as well as comparisons between genotypes at late and early ripening stage.
 
 -   The dendrogram groups genes with similar expression patterns
 
-    -   Clustering methodology not described
     -   Examples of clusters: ACS2/ACS4/PG2A and HB-1/CNR/TAGL1/FUL2.
-
+    -   Clustering methodology not described
+    
 -   Both TF18 and rin exhibit reduced transcriptional changes between ripening stages compared with the wild type.
 
--   Generally greater downregulation of ripening-related genes in TF18 than in rin at the later ripening stage, suggesting a broader regulatory influence of FUL1/FUL2 on these genes.
+-   Generally greater down-regulation of genes in TF18 than in rin at the later ripening stage, suggesting a broader regulatory influence of FUL1/FUL2 on these genes.
 :::
 ::::
 
