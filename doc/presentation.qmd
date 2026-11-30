@@ -47,7 +47,7 @@ Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumse
 
 [^1]: Transcriptional Regulation of Fruit Ripening by Tomato FRUITFULL Homologs and Associated MADS Box Proteins, *The Plant Cell*, Volume 26, Issue 1, January 2014, Pages 89–101, <https://doi.org/10.1105/tpc.113.119453>
 
-![Visualisation of tomato ripening. By Freschi *et al.*[^2]](presentation_files/Tomato_ripening.jpg){width="50%"}
+![Visualisation of tomato ripening. By Freschi *et* 2023 al. [^2]](presentation_files/Tomato_ripening.jpg){width="50%"}
 
 [^2]: Fruit Physiology through Signaling Processes: Latest Advances and Future Challenges. *Int. J. Mol. Sci.* 2023,24, 976. [https://doi.org/10.3390/ijms24020976](https://doi.org/10.3390/ijms24020976Received:)
 
@@ -59,7 +59,7 @@ Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumse
 
 <br>
 
-To test this, we recreate and analyse transcriptome profiling figures from the article and its supplement:
+To test this, we recreate and analyse transcriptome profiling figures from the article and its supplementary data -->
 
 ## Figures to recreate
 
@@ -71,15 +71,25 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 -   **qRT-PCR vs. RNA-seq scatter plot:** Checks how well the two methods agree
 :::
 
-::: {layout-ncol="4" layout-valign="bottom"}
+:::: {layout-ncol="4" layout-valign="bottom"}
+
+:::{.fragment}
 ![Figure 1A.](presentation_files/f1a.jpeg){width="60%"}
+:::
 
+:::{.fragment}
 ![Figure 1B.](presentation_files/f1b.jpeg){width="100%"}
+:::
 
+:::{.fragment}
 ![Supplementary Figure 1A.](presentation_files/sf1a.png){width="90%"}
+:::
 
+:::{.fragment}
 ![Supplementary Figure 1B.](presentation_files/sf1b.png){width="100%"}
 :::
+
+::::
 
 ## Materials: Data from article
 
@@ -120,7 +130,7 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 ::::::
 
-## Figure 2 - PCA Analysis {.smaller}
+## Figure 2 - PC Analysis {.smaller}
 
 ::::: columns
 ::: {.column width="60%"}
@@ -159,16 +169,25 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ## Discussion
 
+- article fig vs ours
+
+Data availability and reproducibility
+- Lacking documentation
+- Source data placement and referencing
+
+## Summing up the project
+
 ::: r-fit-text
+**Validation & Limitation** 
+-   RNA-seq validated against qRT-PCR for selected genes
+-   Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites)
+-   Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
+
 **FUL1/FUL2 suppression limits ripening-associated expression**
 
 -   Many genes induced in the wild type are induced less in TF18 (heatmap)
 -   Little separation between TF18 stages (PCA)
 -   In pink fruit (45 days after pollination), many ripening-related genes are more reduced in TF18 than in *rin*
-
-**Validation & Limitation** - RNA-seq validated against qRT-PCR for selected genes - Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites) - Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
-
-<br>
 
 **Conclusion** Our analysis supports the hypothesis that FUL1/FUL2 are important for ripening-associated gene expression. Their suppression largely limits the changes seen in wild-type fruit, in a pattern distinct from, and for many selected genes stronger than, that of the *rin* mutation.
 :::
