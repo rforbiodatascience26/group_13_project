@@ -48,3 +48,19 @@ options(bitmapType = "cairo")
 ## 06_analysis_PCA.qmd
 
 {{< include 06_analysis_PCA.qmd >}}
+
+### Render each .qmd
+```{r}
+quarto_lst <- c("01_load.qmd", "02_clean.qmd", "03_augment.qmd", 
+           "04_analysis_heatmap.qmd", "05_analysis_SubFig1.qmd", "06_analysis_PCA.qmd")
+
+# Render all .qmd files seperately
+quarto_lst |> 
+  walk(~ quarto_render(.x, execute = TRUE, output_format = "html"))
+```
+
+```{r}
+# Move rendered html to the results folder
+html_files <- list.files(path = getwd(), pattern = "\\.html$", full.names = TRUE)
+file.rename(html_files, file.path("../results/", basename(html_files)))
+```
