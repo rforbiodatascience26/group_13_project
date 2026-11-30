@@ -142,7 +142,9 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 - article fig vs ours
 
-- Data availability and reproducibility
+Data availability and reproducibility
+- Lacking documentation
+- Source data placement and referencing
 
 ## Summing up the project
 
