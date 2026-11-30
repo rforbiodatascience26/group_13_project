@@ -10,7 +10,7 @@
 
 # Presentation link
 
-<https://github.com/rforbiodatascience26/group_13_project/blob/main/doc/presentation.html>
+<https://raw.githack.com/rforbiodatascience26/group_13_project/main/doc/presentation.html>
 
 # Data availability
 
