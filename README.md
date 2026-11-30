@@ -10,7 +10,7 @@
 
 # Presentation link
 
-insert link '.html'
+<https://github.com/rforbiodatascience26/group_13_project/blob/main/doc/presentation.html>
 
 # Data availability
 
@@ -44,6 +44,5 @@ For this work several versions of AI was used:
 - Gemini (Hydrogen, Google, <https://gemini.google.com>)
 - ChatGPT (GPT-6.2, OpenAI, <https://chatgpt.com/>)
 
-- [tool] ([version], [provider], [link])
 
-AI was used for sparring of choices in the code, especially when R documentation of a function was insufficient for understanding of use-cases. All output was assessed and evaluated by an author of this work. We confirm that the work submitted is our own and that we have acknowledged all use of generative AI tools.
+AI was used for sparring of choices in the code, especially when R documentation of a function was insufficient for understanding of use-cases. When a google search didn't suffice to help us understand github errors we asked AI for its input, critically evaluating it against our own understanding, sometimes asking a TA as well. All output was assessed and evaluated by an author of this work. We confirm that the work submitted is our own and that we have acknowledged all use of generative AI tools. 
