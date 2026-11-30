@@ -145,6 +145,8 @@ gene_labels <- heatmap_df |>
 
 ```{r}
 cols_p <- colnames(heatmap_df |> select(where(is.numeric)))
+cols_simplified  <- c("wt","TF18","rin","TF18/wt_2","rin/wt_2","TF18/wt_1","rin/wt_1")
+
 ```
 
 ### Create Heatmap
