@@ -21,7 +21,7 @@ format:
 
 [^1]: Transcriptional Regulation of Fruit Ripening by Tomato FRUITFULL Homologs and Associated MADS Box Proteins, *The Plant Cell*, Volume 26, Issue 1, January 2014, Pages 89–101, <https://doi.org/10.1105/tpc.113.119453>
 
-![Visualisation of tomato ripening. By Freschi *et al.*[^2]](presentation_files/Tomato_ripening.jpg){width="50%"}
+![Visualisation of tomato ripening. By Freschi *et* 2023 al.*[^2]](presentation_files/Tomato_ripening.jpg){width="50%"}
 
 [^2]: Fruit Physiology through Signaling Processes: Latest Advances and Future Challenges. *Int. J. Mol. Sci.* 2023,24, 976. [https://doi.org/10.3390/ijms24020976](https://doi.org/10.3390/ijms24020976Received:)
 
@@ -33,7 +33,7 @@ format:
 
 <br>
 
-To test this, we recreate and analyse transcriptome profiling figures from the article and its supplement:
+To test this, we recreate and analyse transcriptome profiling figures from the article and its supplement data:
 
 ## Figures to recreate
 
