@@ -138,6 +138,12 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 :::::
 
+## Discussion
+
+- article fig vs ours
+
+- Data availability and reproducibility
+
 ## Summing up the project
 
 ::: r-fit-text
