@@ -43,6 +43,7 @@ For this work several versions of AI was used:
 - Claude (Sonnet, 5.5, <https://claude.ai/>)
 - Gemini (Hydrogen, Google, <https://gemini.google.com>)
 - ChatGPT (GPT-6.2, OpenAI, <https://chatgpt.com/>)
+- Copilot (Copilot, Microsoft, <https://copilot.com/da-dk/>)
 
 
 AI was used for sparring of choices in the code, especially when R documentation of a function was insufficient for understanding of use-cases. When a google search didn't suffice to help us understand github errors we asked AI for its input, critically evaluating it against our own understanding, sometimes asking a TA as well. All output was assessed and evaluated by an author of this work. We confirm that the work submitted is our own and that we have acknowledged all use of generative AI tools. 
