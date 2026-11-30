@@ -138,19 +138,21 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 :::
 :::::
 
-## Discussion
+## Summing up the project
 
 ::: r-fit-text
+**Validation & Limitation** 
+-   RNA-seq validated against qRT-PCR for selected genes
+-   Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites)
+-   Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
+
+<br>
+
 **FUL1/FUL2 suppression limits ripening-associated expression**
 
 -   Many genes induced in the wild type are induced less in TF18 (heatmap)
 -   Little separation between TF18 stages (PCA)
 -   In pink fruit (45 days after pollination), many ripening-related genes are more reduced in TF18 than in *rin*
-
-**Validation & Limitation** 
--   RNA-seq validated against qRT-PCR for selected genes
--   Transcriptome analysis only: no direct data on phenotypic changes (e.g. metabolites)
--   Summarised data (replicate means) used where individual replicates were found too late; individual replicates used for PCA
 
 <br>
 
