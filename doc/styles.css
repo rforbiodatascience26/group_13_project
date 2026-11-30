@@ -24,4 +24,16 @@
   align-items: center;
 }
 
+
+.reveal .title-row {
+  display: flex !important;
+  align-items: center !important;   /* vertical centering of each column */
+  height: 600px;                    /* a fixed height gives it room to center in */
+}
+
+.reveal .title-row .column {
+  text-align: center;
+}
+
+
 /*comment*/

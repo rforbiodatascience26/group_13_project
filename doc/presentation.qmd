@@ -1,6 +1,6 @@
 ---
-title: "Transcriptional regulation by key ripening regulators: *FUL1* and *FUL2*"
-subtitle: "Jakob Sandfort Ytte (s194659),Freja Bonde Stürup (s203517), Alma Rosa Willumsen (s224991), Magnus Orkild (s215081) and Fredrik Lodberg Olsen (s215049)"
+#title: "Transcriptional regulation by key ripening regulators: *FUL1* and *FUL2*"
+#subtitle: "Jakob Sandfort Ytte (s194659),Freja Bonde Stürup (s203517), Alma Rosa Willumsen (s224991), Magnus Orkild (s215081) and Fredrik Lodberg Olsen (s215049)"
 format: 
   revealjs:
     theme: dark
@@ -8,7 +8,33 @@ format:
     slide-number: true #adds slide numbers
     footer: "Group 13" #adds a footer on slides
     embed-resources: true
+    title-slide-attributes:
+      data-background-image: presentation_files/Data_Dryad.png
+      data-background-size: 30%
+      data-background-position: center
 ---
+## {#title-slide .title-slide}
+
+
+::::: {.columns .title-row}
+::: {.column width="30%"}
+![](presentation_files/tomato.webp){.title-photo fig-align="center" height="550px"}
+:::
+
+::: {.column width="70%"}
+
+::: {style="font-size: 1.5em;"}
+Transcriptional regulation in tomatoes by key ripening regulators: *FUL1* and *FUL2*
+:::
+
+
+::: {style="font-size: 0.4em;"}
+Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumsen (s224991), <br> Magnus Orkild (s215081) and Fredrik Lodberg Olsen (s215049)
+:::
+:::
+:::::
+
+
 
 ## Introduction to data
 
@@ -120,13 +146,16 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ::::: columns
 ::: {.column width="50%"}
-![](../results/05_SubFig1A.png){width="70%"}
+![](../results/05_SubFig1A.png){width="70%" fig-align="center"}
 :::
 
 ::: {.column width="50%"}
-![](../results/05_SubFig1B.png){width="70%"}
+![](../results/05_SubFig1B.png){width="70%" fig-align="center"}
 :::
 :::::
+
+
+
 
 ## Discussion
 
