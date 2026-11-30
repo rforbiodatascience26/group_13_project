@@ -164,11 +164,48 @@ To test this, we recreate and analyse transcriptome profiling figures from the a
 
 ## Discussion
 
-- article fig vs ours
+::: r-fit-text
+**Comparing reproduced figures to the article**
+:::
 
-Data availability and reproducibility
+::::: {.columns .fragment .fade-in data-fragment-index="1"}
+::: {.column width="50%"}
+
+![Figure 1A.](presentation_files/f1a.jpeg){height="450px"}
+:::
+::: {.column width="50%"}
+![Heatmap w/ Clustering](../results/04_heatmap.png){fig-align="center" height="450px"}
+:::
+:::::
+
+
+
+::::: {.columns .fragment .fade-in data-fragment-index="2"}
+::: {.column width="50%"}
+
+![Supplementary Figure 1A.](presentation_files/sf1a.png){width="90%"}
+
+:::
+::: {.column width="50%"}
+![](../results/05_SubFig1A.png){width="70%" fig-align="center"}
+
+:::
+:::::
+
+::::: {.columns .fragment .fade-in data-fragment-index="3"}
+::: {.column width="50%"}
+![Supplementary Figure 1B.](presentation_files/sf1b.png){width="100%"}
+:::
+::: {.column width="50%"}
+![](../results/05_SubFig1B.png){width="70%" fig-align="center"}
+
+:::
+:::::
+
+**Data availability and reproducibility**
 - Lacking documentation
 - Source data placement and referencing
+
 
 ## Summing up the project
 
