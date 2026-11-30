@@ -8,13 +8,8 @@ format:
     slide-number: true #adds slide numbers
     footer: "Group 13" #adds a footer on slides
     embed-resources: true
-    title-slide-attributes:
-      data-background-image: presentation_files/Data_Dryad.png
-      data-background-size: 30%
-      data-background-position: center
 ---
 ## {#title-slide .title-slide}
-
 
 ::::: {.columns .title-row}
 ::: {.column width="30%"}
