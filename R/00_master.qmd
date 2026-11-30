@@ -72,8 +72,9 @@ library("here")
 ```{r}
 #| echo: false
 
-quarto_lst <- c("01_load.qmd", "02_clean.qmd", "03_augment.qmd", 
-           "04_analysis_heatmap.qmd", "05_analysis_SubFig1.qmd", "06_analysis_PCA.qmd")
+quarto_lst <- c("01_load.qmd", "02_clean.qmd", 
+                "03_augment.qmd", "04_analysis_heatmap.qmd", 
+                "05_analysis_SubFig1.qmd", "06_analysis_PCA.qmd")
 
 # Render all .qmd files separately
 quarto_lst |> 
@@ -85,8 +86,13 @@ quarto_lst |>
 #| echo: false
 
 # Move rendered html to the results folder
-html_files <- list.files(path = getwd(), pattern = "\\.html$", full.names = TRUE)
-file.rename(html_files, file.path("../results/", basename(html_files)))
+html_files <- list.files(path = getwd(), 
+                         pattern = "\\.html$", 
+                         full.names = TRUE)
+
+file.rename(html_files, 
+            file.path("../results/", 
+                      basename(html_files)))
 
 # remove unwanted byproduct folders
 unlink("*_files", recursive = TRUE)
