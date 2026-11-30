@@ -54,7 +54,7 @@ Jakob Sandfort Ytte (s194659), Freja Bonde Stürup (s203517), Alma Rosa Willumse
 
 <br>
 
-To test this, we recreate and analyse transcriptome profiling figures from the article and its supplementary data -->→
+To test this, we recreate and analyse transcriptome profiling figures from the article and its supplementary data -->
 
 ## Figures to recreate
 
